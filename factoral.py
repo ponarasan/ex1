@@ -1,16 +1,11 @@
-def fact(x):
-    a = 1
-    b = 1
-    if x == 0:
-        a = 1
-    if x < 0:
-        print('enter valid whole number!')
-    if x > 0:
-        while b < x:
-            a = a * b
-            b += 1
-    yield a
-#main
-z = input('Enter a number')
-g = (fact(n) for n in range (0,int(z)))
-print(next(g))
+
+num = 7
+factorial = 1
+if num < 0:
+   print("Sorry, factorial does not exist for negative numbers")
+elif num == 0:
+   print("The factorial of 0 is 1")
+else:
+   for i in range(1,num + 1):
+       factorial = factorial*i
+   print("The factorial of",num,"is",factorial)
